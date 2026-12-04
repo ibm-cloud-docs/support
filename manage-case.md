@@ -3,7 +3,7 @@
 copyright:
 
   years: 2019, 2026
-lastupdated: "2026-11-26"
+lastupdated: "2026-12-04"
 
 keywords: managing support cases, IBM Cloud support, case management, update support ticket, view case status, resolve support case, case severity, close support ticket, reopen case, Paver, IBM Paver
 
@@ -21,8 +21,13 @@ Learn how to manage your {{site.data.keyword.cloud}} support cases, including tr
 
 To view and manage your support cases, go to the [Manage cases page](/unifiedsupport/cases). If you're a classic infrastructure user, and you don't see a listing of a previous case, click **View classic infrastructure cases**.
 
+
 You can also view your IBM support cases on the Manage cases page, but they can only be managed in the [IBM support portal](https://www.ibm.com/mysupport/s/){: external}. Access for viewing these cases is controlled in the IBM support portal. For more information about access, see [Managing Your Support Account Access](https://www.ibm.com/mysupport/s/article/Managing-Your-Support-Account-Access?language=en_US){: external}.
 {: note}
+
+
+
+
 
 ## Viewing support cases by using the API
 {: #viewing-case-api}
@@ -341,6 +346,8 @@ To ensure that users are notified about updates to an existing support case that
 
 
 
+
+
 ## Support case status types
 {: #search-case-status}
 
@@ -355,6 +362,10 @@ When your response to an update in your support case is needed, the status is di
 | Resolved            | The support case is considered finished and ready to be closed. |
 | Closed              | Case is closed by a support engineer and can't be reopened. |
 {: caption="Support case status types" caption-side="bottom"}
+
+
+
+
 
 ## Escalating support cases
 {: #escalation}
