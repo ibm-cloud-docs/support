@@ -3,7 +3,7 @@
 copyright:
 
   years: 2015, 2026
-lastupdated: "2026-11-26"
+lastupdated: "2026-12-08"
 
 keywords: IBM Cloud support plans, basic support, advanced support, premium support, cloud support, IBM Cloud sales, technical support, response time
 
@@ -34,7 +34,7 @@ The following table compares the support plans available for Pay-As-You-Go accou
 | **[Case severity](/docs/support?topic=support-support-case-severity)** | Not available | All severity levels available | All severity levels available |
 | **Initial response time objectives** | No SLO for response time | Severity 1: Less than 1 hour  \n Severity 2: Less than 2 hours  \n Severity 3: Less than 4 hours  \n Severity 4: Less than 8 hours | Severity 1: Less than 15 minutes  \n Severity 2: Less than 1 hour  \n Severity 3: Less than 2 hours  \n Severity 4: Less than 4 hours |
 | **Additional support** | None | None | Technical Account Manager  \n Quarterly business reviews  \n Access to experts  \n Event management support |
-| **Pricing** | Included with cloud entitlement |  Pay-As-You-Go, Subscription, or Enterprise Savings Plan: Starting at USD 200 per month or 10% of consumption if it exceeds the monthly starting price. Pricing varies by plan type for new plans, see [Advanced support pricing](/docs/support?topic=support-support-plans#advanced-pricing). \n Charges for third-party services are excluded from Advanced support cost calculations. | Pay-As-You-Go, Subscription, or Enterprise Savings Plan: Starting at USD 10,000 per month or 10% of consumption if it exceeds the monthly starting price. Pricing varies by plan type for new plans, see [Premium support pricing](/docs/support?topic=support-support-plans#premium-pricing). \n Charges for third-party services are excluded from Premium support cost calculations. For more information, see [Viewing your support costs](/docs/support?topic=support-support#view-support). 
+| **Pricing** | Included with cloud entitlement |  Pay-As-You-Go, Subscription, or Enterprise Savings Plan: Starting at USD 200 per month or 10% of consumption if it exceeds the monthly starting price. \n Charges for third-party services are excluded from Advanced support cost calculations. | Pay-As-You-Go, Subscription, or Enterprise Savings Plan: Starting at USD 10,000 per month or 10% of consumption if it exceeds the monthly starting price. Pricing varies by plan type for new plans. \n Charges for third-party services are excluded from Premium support cost calculations. For more information, see [Viewing your support costs](/docs/support?topic=support-support#view-support). 
 {: row-headers}
 {: class="comparison-table"}
 {: caption="Support plan comparison" caption-side="bottom"}
