@@ -3,7 +3,7 @@
 copyright:
 
   years: 2021, 2026
-lastupdated: "2026-11-26"
+lastupdated: "2026-12-11"
 
 keywords: IBM Cloud notifications, notification preferences, user notifications, distribution list, notification distribution list, webhooks, Slack webhooks, Microsoft Teams webhooks, ServiceNow webhooks, SNOW, email notifications
 
@@ -92,6 +92,21 @@ To add an existing {{site.data.keyword.en_short}} service instance to the notifi
 1. Click **Add**.
 
 You cannot add an {{site.data.keyword.en_short}} service instance to the notification distribution list that is already configured.
+{: note}
+
+### Adding an {{site.data.keyword.en_short}} instance from another account in an enterprise
+{: #event-notifications-enterprise-account}
+
+If your account is part of an enterprise, you can add an {{site.data.keyword.en_short}} instance from a different account in the same enterprise to your distribution list. You must have the required roles in both accounts.
+
+To add an {{site.data.keyword.en_short}} instance from another enterprise account, complete the following steps:
+
+1. In the {{site.data.keyword.cloud_notm}} console, go to **Manage > Account > Notification distribution list**.
+1. Click **Add > {{site.data.keyword.en_short}}**.
+1. Select an {{site.data.keyword.en_short}} service instance from the list. The list includes instances that you have access to in this account and in other accounts in the same enterprise. To see instances from other accounts, you must be a member of those accounts and have the required roles assigned to you in them.
+1. Click **Add**.
+
+An account can restrict [user external identity interactions](/docs/iam?topic=iam-cross-acct). If it does, you can't add {{site.data.keyword.en_short}} instances from that account. For more information about allowing this action, see [Using the allowlist feature](/docs/iam?topic=iam-cross-acct#using-allowlist).
 {: note}
 
 ### Sending test notifications to an {{site.data.keyword.en_short}} instance
@@ -377,3 +392,15 @@ First, you need to create a Scripted REST API on the ServiceNow website. After t
 When you are ready with the process and have the URL for your Scripted REST API, you can start to use it on the **{{site.data.keyword.cloud_notm}} Notification distribution list** page and create webhooks.
 
 To get to know the complete ServiceNow webhook integration process, follow the instructions in the [How to Integrate Webhooks Into ServiceNow](https://www.servicenow.com/community/in-other-news/how-to-integrate-webhooks-into-servicenow/ba-p/2271745){: external} blog post. This blog walks you through the steps in detail.
+
+## Managing access with enterprise-managed IAM action control templates
+{: #enterprise-action-control}
+
+In an enterprise, you can use [IAM action control templates](/docs/enterprise-management?topic=enterprise-management-act-template-create) to centrally restrict users in child accounts from editing the distribution list of a child account.
+
+To restrict users from editing the distribution list, [create an action control template](/docs/enterprise-management?topic=enterprise-management-act-template-create&interface=ui#create-act-ui) with the following settings:
+
+- For the service, select **Platform Notifications**.
+- For the disallowed action, specify `notificationapi.accountemails.update`.
+
+After you assign the action control template to a child account, users in that account can't edit its distribution list.
